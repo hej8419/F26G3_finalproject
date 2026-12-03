@@ -16,11 +16,11 @@
 
 | Item | Description |
 |---|---|
-| Group | Group [Number] |
-| Members | [Names] |
+| Group | Group [3] |
+| Members | [하은재], [백지민], [남다솜], [이다윤] |
 | Selected textbook lesson | Lesson [3] |
 | Lesson topic | [Topic] |
-| Target learners | [School level and grade] |
+| Target learners | [Primary and secondary school students] |
 | Lesson duration | [e.g., 45 minutes] |
 | Learning Focus 1 | [Language learning area] |
 | Learning Focus 2 | [Language learning area] |
