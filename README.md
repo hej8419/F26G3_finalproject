@@ -22,8 +22,8 @@
 | Lesson topic | [Topic] |
 | Target learners | [Primary and secondary school students] |
 | Lesson duration | [e.g., 45 minutes] |
-| Learning Focus 1 | [Language learning area] |
-| Learning Focus 2 | [Language learning area] |
+| Learning Focus 1 | [Reading] |
+| Learning Focus 2 | [Grammar] |
 | Streamlit website | [Website link] |
 | Video tour | [Video link] |
 
